@@ -1,0 +1,49 @@
+# Site
+name: "Closed-Loop Neuro Lab"
+title: "Closed-Loop Neuro Lab"
+description: "Closed-Loop Neuro Lab"
+logo: 'assets/images/logo.png'
+favicon: 'assets/images/logo.png'
+url: "https://c-lnl.github.io"
+baseurl: ""
+google_analytics: ""
+disqus: ''
+include: ["_pages"]
+permalink: /:title/
+
+# Plugins
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-seo-tag
+    
+collections:
+  gallery:
+    output: true
+    permalink: /gallery/:title
+  news:
+    output: true
+    permalink: /news/:title
+  team:
+    output: true
+    permalink: /team/:path
+
+# Other
+markdown: kramdown
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    block:
+      line_numbers: true
+
+# Adsense (change to "enabled" to activate, also your client id and ad slot. Create a new ad unit from your Adsense account to get the slot.)
+adsense: "disabled"
+adsense-data-ad-client: "ca-pub-3412143450191416"
+adsense-data-ad-slot: "1363087678"
+
+# Lazy Images ("enabled" or "disabled")
+lazyimages: "disabled"
+
+exclude: [changelog.md, LICENSE.txt, README.md, Gemfile, Gemfile.lock]

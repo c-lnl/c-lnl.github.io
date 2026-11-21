@@ -1,0 +1,32 @@
+---
+layout: default
+title: "Our Team"
+hero_image: "/assets/images/neuron.png"
+hero_title: "Team"
+permalink: /team/
+---
+
+<!-- Team Page -->
+<section class="team-section">
+    <div class="container">
+        <!-- Define Role Order -->
+        {% assign role_order = "Principal Investigator,Research Professor,Postdoc,PhD Student,Post-Master Researcher,Lab Manager,Collaborators" | split: "," %}        
+        <!-- Group Team by Role -->
+        {% assign grouped_team = site.team | group_by: "role" %}
+        
+        <!-- Iterate by Defined Role Order -->
+        {% for role in role_order %}
+            {% assign members = site.team | where: "role", role | sort: "name" %}
+            {% if members.size > 0 %}
+                <div class="section-title">
+                    <h2><span>{{ role }}</span></h2>
+                </div>
+                <div class="row justify-content-center">
+                    {% for member in members %}
+                        {% include teambox.html item=member %}
+                    {% endfor %}
+                </div>
+            {% endif %}
+        {% endfor %}
+    </div>
+</section>

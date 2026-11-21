@@ -1,0 +1,38 @@
+<!-- begin teambox -->
+<div class="col-md-6 mb-30px">
+    <div class="listfeaturedtag h-100">
+        <div class="row h-100">
+            <!-- Image Section -->
+            <div class="col-12 col-md-12 col-lg-5 pr-lg-0">
+                <div class="h-100">
+                    <div class="wrapthumbnail">
+                        <a href="{{ include.item.url }}">
+                            {% if include.item.image %}
+                                <img class="featured-box-img-cover" src="{{ include.item.image }}">
+                            {% else %}
+                                <img class="featured-box-img-cover" src="/assets/images/default-neuron.png">
+                            {% endif %}
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- Content Section -->
+            <div class="col-12 col-md-12 col-lg-7">
+                <div class="h-100 card-group">
+                    <div class="card">
+                        <div class="card-body">
+                            <h2 class="card-title">
+                                <a href="{{ site.baseurl }}{{ include.item.url }}" class="text-dark">{{ include.item.name }}</a>
+                            </h2>
+                            <h4 class="card-text">{{ include.item.position }}</h4>
+                            <p class="card-text" style="color: rgba(0, 0, 0, .44); font-size: 0.95rem; line-height: 1.6; font-weight: 400; margin-top: 30px;">
+                                {{ include.item.description | markdownify }}
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- end teambox -->

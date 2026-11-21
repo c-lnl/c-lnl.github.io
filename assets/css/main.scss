@@ -1,0 +1,47 @@
+---
+# Add a comment to make this file sass-y.
+# Change this file for any custom CSS.
+---
+
+/* We need to add display:inline in order to align the '>>' of the 'read more' link */
+.post-excerpt p {
+	display:inline;
+}
+
+// Import partials from `sass_dir` (defaults to `_sass`)
+@import
+	"syntax",
+    "starsnonscss"
+;
+
+/* Closed-Loop Neuro Lab — restrained visual refresh */
+:root { --lab-ink:#182d39; --lab-muted:#526674; --lab-accent:#1e7d84; --lab-pale:#edf6f5; }
+.lab-section { padding-top: 4.5rem; padding-bottom: 3rem; }
+.lab-section h2 { color:var(--lab-ink); font-weight:750; letter-spacing:-.035em; line-height:1.15; }
+.lab-eyebrow { color:var(--lab-accent); font-weight:750; font-size:.78rem; letter-spacing:.16em; margin-bottom:1rem; }
+.lab-intro { max-width:1050px; }
+.lab-intro h2 { max-width:850px; font-size:clamp(2rem,4vw,3.5rem); margin-bottom:1.5rem; }
+.lab-lead { font-size:1.22rem; line-height:1.8; color:var(--lab-muted); max-width:920px; }
+.lab-actions { display:flex; flex-wrap:wrap; gap:1.4rem; align-items:center; margin-top:2rem; }
+.lab-button { display:inline-block; padding:.85rem 1.35rem; border-radius:6px; background:var(--lab-ink); color:white!important; text-decoration:none!important; font-weight:650; }
+.lab-button:hover { background:var(--lab-accent); }
+.lab-text-link,.lab-end-link a { color:var(--lab-accent); font-weight:700; }
+.lab-card-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.15rem; margin-top:1.8rem; }
+.lab-card { display:block; background:var(--lab-pale); padding:1.65rem; border-radius:10px; color:var(--lab-ink)!important; text-decoration:none!important; }
+.lab-card h3 { font-size:1.24rem; font-weight:750; margin:1rem 0; color:var(--lab-ink); }
+.lab-card p { color:var(--lab-muted); line-height:1.7; margin-bottom:0; }
+.lab-card-number { color:var(--lab-accent); font-size:.85rem; font-weight:750; }
+.lab-publication-feature { display:flex; justify-content:space-between; align-items:center; gap:2rem; background:#f4f8f8; border-radius:12px; padding:2rem; margin-top:2rem; margin-bottom:2rem; }
+.lab-publication-feature p { color:var(--lab-muted); max-width:650px; }
+.lab-prose { max-width:1050px; }
+.lab-prose > p { line-height:1.85; }
+.lab-research-block { padding:1.6rem 0; border-bottom:1px solid #dce6e8; }
+.lab-research-block h3 { color:var(--lab-ink); font-weight:750; }
+.lab-research-block p { line-height:1.8; color:var(--lab-muted); }
+.lab-paper { display:grid; grid-template-columns:80px 1fr; gap:1.5rem; border-bottom:1px solid #dce6e8; padding:1.5rem 0; }
+.lab-paper-year { color:var(--lab-accent); font-weight:750; }
+.lab-paper h3 { font-size:1.17rem; color:var(--lab-ink); font-weight:750; }
+.lab-paper p { color:var(--lab-muted); margin-bottom:.3rem; }
+.lab-source-note { font-size:.94rem; color:var(--lab-muted); }
+.lab-end-link { margin-top:2rem; }
+@media(max-width:767px){.lab-section{padding-top:2.5rem;padding-bottom:2rem}.lab-card-grid{grid-template-columns:1fr}.lab-publication-feature{display:block}.lab-publication-feature .lab-button{margin-top:1rem}.lab-paper{grid-template-columns:1fr;gap:.4rem}}
