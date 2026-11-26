@@ -5,36 +5,13 @@ hero_title: "Closed-Loop<br>Neuro Lab"
 ---
 <section class="lab-intro container lab-section">
   <h2>Understanding how minds learn, monitor, and adapt.</h2>
-  <p class="lab-lead">We investigate how humans and other biological agents learn from limited experience, make decisions under uncertainty, and use higher-order cognitive processes to guide adaptive behavior. Our research connects reinforcement learning, metacognition, brain dynamics, and artificial intelligence.</p>
+  <p class="lab-lead">Our lab is broadly interested into how humans and animals learn from small sample. Understanding how the brain transforms complicated, multi-dimensional problems to something amenable. What is the role of higher order cognitive functions in reinforcement learning? What is the neural substrate of this interplay? We are also particularly interested in the role played by consciousness and metacognition, which we think are intimately related. We also look at these questions from the perspective of psychiatric disorders.
+
+    Ultimately we aim to understand these functions in the (human) brain, as well as to develop models, methods, applications, that merge neuroscience and artificial intelligence.
+
+    Please get in touch if you are interested to work with us!</p>
   <div class="lab-actions"><a class="lab-button" href="{{ '/about/' | relative_url }}">Explore our research</a><a class="lab-text-link" href="{{ '/team/' | relative_url }}">Meet the team &rarr;</a></div>
 </section>
-<section class="container lab-section">
 
-    <div class="section-title">
-        <h2><span>Research themes</span></h2>
-    </div>
-
-    <div class="lab-card-grid">
-
-        <div class="lab-card">
-            <h3>Decision-making, cognition &amp; metacognition</h3>
-        </div>
-
-        <div class="lab-card">
-            <h3>Reinforcement Learning</h3>
-        </div>
-
-        <div class="lab-card">
-            <h3>Maladaptive behaviours in psychiatric disorders</h3>
-        </div>
-
-        <div class="lab-card">
-            <h3>Characterization of brain dynamics</h3>
-        </div>
-
-    </div>
-
-</section>
-<section class="container lab-section lab-publication-feature"><div><div class="lab-eyebrow">Publications</div><p>Explore our selected publications.</p></div><a class="lab-button" href="{{ '/publications/' | relative_url }}">View publications</a></section>
-<section class="container lab-section"><div class="section-title"><h2><span><a href="{{ '/news/' | relative_url }}">News</a></span></h2></div><div class="row">{% assign sorted_news = site.news | sort: 'date' | reverse %}{% for item in sorted_news limit:3 %}{% include newsbox.html %}{% endfor %}</div></section>
-<section class="container lab-section"><div class="section-title"><h2><span><a href="{{ '/gallery/' | relative_url }}">Gallery</a></span></h2></div><div class="row">{% assign sorted_gallery = site.gallery | sort: 'date' | reverse %}{% for item in sorted_gallery limit:3 %}{% include gallerybox.html %}{% endfor %}</div></section>
+<section class="container lab-section lab-publication-feature"><div><div class="lab-eyebrow"  style="font-size: 1rem;">Publications</div><p>Explore our selected publications.</p></div><a class="lab-button" href="{{ '/publications/' | relative_url }}">View publications</a></section>
+<section class="container lab-section"><div class="section-title"><h2><span><a href="{{ '/news/' | relative_url }}"  style="color: #182d39;">News</a></span></h2></div><div class="row">{% assign sorted_news = site.news | sort: 'date' | reverse %}{% for item in sorted_news limit:3 %}{% include newsbox.html %}{% endfor %}</div></section>

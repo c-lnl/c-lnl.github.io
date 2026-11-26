@@ -2,6 +2,6 @@
 name: "Aurelio Cortese"
 role: "Principal Investigator"
 layout: default
-description: "Aurelio's research focuses on understanding how humans and animals learn from limited experience and how the brain simplifies complex, multidimensional problems. He is particularly interested in the role of higher-order cognitive functions, consciousness, and metacognition in reinforcement learning, as well as their neural mechanisms and relevance to psychiatric disorders."
+description: "Aurelio studies the computational and neural bases of learning and decision-making, from reinforcement learning and credit assignment to metacognition and fear memories, using decoded neurofeedback to causally probe their mechanisms."
 image: "/assets/images/team/aurelio.jpg"
 ---

@@ -6,44 +6,36 @@ hero_image: "/assets/images/neuron.png"
 permalink: /about/
 ---
 
-<section class="container lab-section lab-prose lab-about-mission">
-
-    <div class="lab-eyebrow">OUR MISSION</div>
-
-    <h2>How does the brain learn and adapt?</h2>
-
-    <p class="lab-lead">
-        The Closed-Loop Neuro Lab investigates the neural and computational mechanisms underlying flexible and adaptive behavior in humans and other biological agents. Our central goal is to understand how the brain learns from limited experience and transforms complex, multidimensional problems into manageable representations that support efficient learning and decision-making.
-    </p>
-
-    <p>
-        We are particularly interested in the interplay between higher-order cognitive functions and reinforcement learning. How does the brain represent uncertainty, and how does it influence decisions? What neural mechanisms support the interaction between cognition and learning? What are the computational foundations of metacognition, consciousness, reasoning, and generalization? We investigate how these processes contribute to adaptive behavior and how they may be altered in psychiatric disorders.
-    </p>
-
-    <p>
-        To address these questions, we combine functional magnetic resonance imaging (fMRI), real-time experiments, decoded neurofeedback, psychophysics, behavioral tasks, computational modeling, simulations, and machine learning. Our research involves both healthy participants and clinical populations.
-    </p>
-
-    <p>
-        Ultimately, we aim not only to understand how the brain learns, reasons, and adapts, but also to develop computational models, methods, and applications that bridge neuroscience and artificial intelligence.
-    </p>
-
-</section>
-
-<!-- SEPARATE ABOUT IMAGE -->
-
 <section class="container lab-about-image-section">
     <img
         src="{{ '/assets/images/about.png' | relative_url }}"
         alt="Closed-Loop Neuro Lab research"
-        class="lab-about-image">
+        style="width: 70%; height: auto; display: block; margin: 0 auto;">
 </section>
 
-<!-- RESEARCH THEMES -->
+<section class="container lab-section lab-prose lab-about-mission">
 
-<section class="container lab-section lab-prose">
- 
-    <p class="lab-end-link">
+    <p>
+        Our long-term research agenda is to understand the nature of flexible and adaptive behaviours in humans and biological agents in general. In a nutshell, we try to understand the ability to learn and adapt from limited experience.
+    </p>
+
+    <p>
+        What is the interplay between higher order cognitive functions and reinforcement learning processes? How is uncertainty represented in the brain and what role does it play in decision making? What are the computational properties of metacognition and reasoning? What is generalization and what are its neural/computational underpinnings?
+    </p>
+
+    <p>
+        We study these questions in healthy participants as well as in clinical populations, by using a big magnet (fMRI), and a combination of real-time experiments, psychophysics, behavioural tasks, computational modeling and simulations, and some machine learning.
+    </p>
+
+    <p>Our research can be divided into four main streams:</p>
+    <ol>
+        <li>Decision-making, cognition and metacognition</li>
+        <li>Reinforcement learning</li>
+        <li>Maladaptive behaviours in psychiatric disorders</li>
+        <li>Characterization of brain dynamics</li>
+    </ol>
+
+    <p class="lab-end-link" style="margin-top: 35px; margin-bottom: 0;">
         <a href="{{ '/publications/' | relative_url }}">
             Explore our publications &rarr;
         </a>
