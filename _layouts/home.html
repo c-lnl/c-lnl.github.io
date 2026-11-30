@@ -12,9 +12,18 @@
     <link href="{{ site.baseurl }}/assets/css/screen.css" rel="stylesheet">
     <link href="{{ site.baseurl }}/assets/css/main.css" rel="stylesheet">
 
+    <link rel="icon" type="image/png" href="{{ '/assets/images/newIcon.png' | relative_url }}">
+
     <script src="{{ site.baseurl }}/assets/js/jquery.min.js"></script>
 
     <style>
+        .hero {
+            background-image: url('{{ "/assets/images/neuron.png" | relative_url }}');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 450px;
+        }
         /* Base styles for all screens */
         .hero-content h1 {
             font-size: 4rem;
@@ -81,9 +90,16 @@ ga('send', 'pageview');
     <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top mediumnavigation nav-down">
         <div class="container pr-0 d-flex align-items-center">
             <!-- Logo and Title -->
-            <a class="navbar-brand d-flex align-items-center" href="{{ site.baseurl }}/">
-                <span class="site-title" style="font-size: 15px; line-height: 1.0; margin-top: 0px; margin-bottom: 0px; padding: 0px; font-weight: bold;">
-                    Closed-Loop<br>Neuro Lab
+            <a class="navbar-brand" href="{{ '/' | relative_url }}"
+            style="display: flex; align-items: center; gap: 10px;">
+
+                <img src="{{ '/assets/images/newIcon.png' | relative_url }}"
+                    alt="Closed-Loop Neuro Lab logo"
+                    style="width: 45px; height: 45px; object-fit: contain;">
+
+                <span style="font-size: 18px; font-weight: 700; line-height: 1.05; color: #171717;">
+                    Closed-Loop<br>
+                    Neuro Lab
                 </span>
             </a>
 

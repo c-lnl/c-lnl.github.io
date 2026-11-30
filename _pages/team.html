@@ -6,21 +6,20 @@ hero_title: "Team"
 permalink: /team/
 ---
 
-<!-- Team Page -->
 <section class="team-section">
     <div class="container">
+
         <!-- Define Role Order -->
-        {% assign role_order = "Principal Investigator,Research Professor,Postdoc,PhD Student,Post-Master Researcher,Lab Manager,Collaborators" | split: "," %}        
-        <!-- Group Team by Role -->
-        {% assign grouped_team = site.team | group_by: "role" %}
-        
-        <!-- Iterate by Defined Role Order -->
+        {% assign role_order = "Principal Investigator,Research Professor,Postdoc,PhD Student,Post-Master Researcher,Lab Manager" | split: "," %}
+
+        <!-- Team Members -->
         {% for role in role_order %}
             {% assign members = site.team | where: "role", role | sort: "name" %}
             {% if members.size > 0 %}
                 <div class="section-title">
                     <h2><span>{{ role }}</span></h2>
                 </div>
+
                 <div class="row justify-content-center">
                     {% for member in members %}
                         {% include teambox.html item=member %}
@@ -28,5 +27,76 @@ permalink: /team/
                 </div>
             {% endif %}
         {% endfor %}
+
+        <!-- Collaborators -->
+        <div class="section-title">
+            <h2><span>Collaborators</span></h2>
+        </div>
+
+        <ul class="lab-collaborators">
+
+            <li>
+                <a href="https://scholar.google.co.kr/citations?user=RGBSG7EAAAAJ&hl=en"
+                   target="_blank" rel="noopener noreferrer">
+                    Hakwan Lau
+                </a>
+                <span class="collaborator-affiliation">
+                    Institute for Basic Science (IBS) &amp;
+                    Sungkyunkwan University, South Korea
+                </span>
+            </li>
+
+            <li>
+                <a href="https://scholar.google.co.kr/citations?hl=en&user=eItt1JEAAAAJ"
+                   target="_blank" rel="noopener noreferrer">
+                    Benedetto De Martino
+                </a>
+                <span class="collaborator-affiliation">
+                    University College London (UCL), UK
+                </span>
+            </li>
+
+            <li>
+                <a href="https://scholar.google.com/citations?user=7QxMdUMAAAAJ&hl=en"
+                   target="_blank" rel="noopener noreferrer">
+                    Ai Koizumi
+                </a>
+                <span class="collaborator-affiliation">
+                    Sony Computer Science Laboratories, Japan
+                </span>
+            </li>
+
+            <li>
+                <a href="https://scholar.google.com/citations?user=MtolH1MAAAAJ&hl=en"
+                   target="_blank" rel="noopener noreferrer">
+                    Kazuhisa Shibata
+                </a>
+                <span class="collaborator-affiliation">
+                    RIKEN Center for Brain Science, Japan
+                </span>
+            </li>
+
+            <li>
+                <a href="https://scholar.google.com/citations?hl=en&user=dszaxVMAAAAJ"
+                   target="_blank" rel="noopener noreferrer">
+                    Yuji Ikegaya
+                </a>
+                <span class="collaborator-affiliation">
+                    The University of Tokyo, Japan
+                </span>
+            </li>
+
+            <li>
+                <a href="https://scholar.google.com/citations?user=2nUaSXEAAAAJ&hl=en"
+                   target="_blank" rel="noopener noreferrer">
+                    Ranganatha Sitaram
+                </a>
+                <span class="collaborator-affiliation">
+                    St. Jude Children’s Research Hospital, USA
+                </span>
+            </li>
+
+        </ul>
+
     </div>
 </section>

@@ -2,16 +2,69 @@
 layout: home
 title: Home
 hero_title: "Closed-Loop<br>Neuro Lab"
+hero_image: "/assets/images/neuron.png"
 ---
-<section class="lab-intro container lab-section">
-  <h2>Understanding how minds learn, monitor, and adapt.</h2>
-  <p class="lab-lead">Our lab is broadly interested into how humans and animals learn from small sample. Understanding how the brain transforms complicated, multi-dimensional problems to something amenable. What is the role of higher order cognitive functions in reinforcement learning? What is the neural substrate of this interplay? We are also particularly interested in the role played by consciousness and metacognition, which we think are intimately related. We also look at these questions from the perspective of psychiatric disorders.
 
-    Ultimately we aim to understand these functions in the (human) brain, as well as to develop models, methods, applications, that merge neuroscience and artificial intelligence.
+<section class="lab-intro container lab-section"
+         style="padding-top: 45px; margin-top: 0;">
 
-    Please get in touch if you are interested to work with us!</p>
-  <div class="lab-actions"><a class="lab-button" href="{{ '/about/' | relative_url }}">Explore our research</a><a class="lab-text-link" href="{{ '/team/' | relative_url }}">Meet the team &rarr;</a></div>
+    <h1 class="lab-title"
+        style="font-size: 3rem; font-weight: 700; margin-top: 0; margin-bottom: 25px;">
+        Closed-Loop Neuro Lab
+    </h1>
+
+    <p class="lab-lead">
+        Our lab is broadly interested into how humans and animals learn from small sample. Understanding how the brain transforms complicated, multi-dimensional problems to something amenable. What is the role of higher order cognitive functions in reinforcement learning? What is the neural substrate of this interplay? We are also particularly interested in the role played by consciousness and metacognition, which we think are intimately related. We also look at these questions from the perspective of psychiatric disorders.
+
+        Ultimately we aim to understand these functions in the (human) brain, as well as to develop models, methods, applications, that merge neuroscience and artificial intelligence.
+
+        Please get in touch if you are interested to work with us!
+    </p>
+
+    <div class="lab-actions">
+        <a class="lab-button" href="{{ '/about/' | relative_url }}">
+            Explore our research
+        </a>
+        <a class="lab-button" href="{{ '/team/' | relative_url }}">
+            Meet the team &rarr;
+        </a>
+    </div>
+
 </section>
 
-<section class="container lab-section lab-publication-feature"><div><div class="lab-eyebrow"  style="font-size: 1rem;">Publications</div><p>Explore our selected publications.</p></div><a class="lab-button" href="{{ '/publications/' | relative_url }}">View publications</a></section>
-<section class="container lab-section"><div class="section-title"><h2><span><a href="{{ '/news/' | relative_url }}"  style="color: #182d39;">News</a></span></h2></div><div class="row">{% assign sorted_news = site.news | sort: 'date' | reverse %}{% for item in sorted_news limit:3 %}{% include newsbox.html %}{% endfor %}</div></section>
+<section class="container lab-section lab-publication-feature">
+
+    <div>
+        <div class="lab-eyebrow" style="font-size: 1rem;">
+            Publications
+        </div>
+        <p>Explore our selected publications.</p>
+    </div>
+
+    <a class="lab-button" href="{{ '/publications/' | relative_url }}">
+        View publications
+    </a>
+
+</section>
+
+<section class="container lab-section">
+
+    <div class="section-title">
+        <h2>
+            <span>
+                <a href="{{ '/news/' | relative_url }}"
+                   style="color: #182d39;">
+                    News
+                </a>
+            </span>
+        </h2>
+    </div>
+
+    <div class="row">
+        {% assign sorted_news = site.news | sort: 'date' | reverse %}
+        {% for item in sorted_news limit:3 %}
+            {% include newsbox.html %}
+        {% endfor %}
+    </div>
+
+</section>

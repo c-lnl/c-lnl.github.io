@@ -4,16 +4,17 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-    <link rel="icon" href="{{ site.baseurl }}/assets/images/logo.png">
-
     <title>{{ page.title }} | {{site.name}}</title>
 
     {% seo %}
 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
     
     <link href="{{ site.baseurl }}/assets/css/screen.css" rel="stylesheet">
     <link href="{{ site.baseurl }}/assets/css/main.css" rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="{{ '/assets/images/newIcon.png' | relative_url }}">
 
     <script src="{{ site.baseurl }}/assets/js/jquery.min.js"></script>
     <style>
@@ -83,10 +84,18 @@ ga('send', 'pageview');
     <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top mediumnavigation nav-down">
         <div class="container pr-0 d-flex align-items-center">
             <!-- Logo and Title -->
-            <a class="navbar-brand d-flex align-items-center" href="{{ site.baseurl }}/">
-                <span class="site-title" style="font-size: 15px; line-height: 1.0; margin-top: 0px; margin-bottom: 0px; padding: 0px; font-weight: bold;">
-                    Closed-Loop<br>Neuro Lab
+            <a class="navbar-brand" href="{{ '/' | relative_url }}"
+            style="display: flex; align-items: center; gap: 10px;">
+
+                <img src="{{ '/assets/images/newIcon.png' | relative_url }}"
+                    alt="Closed-Loop Neuro Lab logo"
+                    style="width: 45px; height: 45px; object-fit: contain;">
+
+                <span style="font-size: 18px; font-weight: 700; line-height: 1.05; color: #171717;">
+                    Closed-Loop<br>
+                    Neuro Lab
                 </span>
+
             </a>
 
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarMediumish" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">

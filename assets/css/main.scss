@@ -15,7 +15,7 @@
 ;
 
 /* Closed-Loop Neuro Lab — restrained visual refresh */
-:root { --lab-ink:#182d39; --lab-muted:#526674; --lab-accent:#1e7d84; --lab-pale:#edf6f5; }
+:root { --lab-ink:#182d39; --lab-muted:#526674; --lab-accent:#16497d; --lab-pale:#edf6f5; }
 .lab-section { padding-top: 4.5rem; padding-bottom: 3rem; }
 .lab-section h2 { color:var(--lab-ink); font-weight:750; letter-spacing:-.035em; line-height:1.15; }
 .lab-eyebrow { color:var(--lab-accent); font-weight:750; font-size:.78rem; letter-spacing:.16em; margin-bottom:1rem; }
@@ -45,3 +45,68 @@
 .lab-source-note { font-size:.94rem; color:var(--lab-muted); }
 .lab-end-link { margin-top:2rem; }
 @media(max-width:767px){.lab-section{padding-top:2.5rem;padding-bottom:2rem}.lab-card-grid{grid-template-columns:1fr}.lab-publication-feature{display:block}.lab-publication-feature .lab-button{margin-top:1rem}.lab-paper{grid-template-columns:1fr;gap:.4rem}}
+
+/* Override original Mediumish theme colours */
+
+a {
+    color: var(--lab-accent);
+}
+
+a:hover {
+    color: var(--lab-ink);
+}
+
+/* Publication titles */
+.lab-paper h3 a,
+.lab-paper h3 a:visited {
+    color: var(--lab-ink);
+    text-decoration: none;
+}
+
+.lab-paper h3 a:hover {
+    color: var(--lab-accent);
+    text-decoration: underline;
+}
+
+/* Google Scholar links */
+.lab-scholar-link,
+.lab-scholar-link:visited {
+    color: var(--lab-accent);
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-block;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.lab-scholar-link:hover,
+.lab-scholar-link:focus-visible {
+    color: var(--lab-ink);
+    text-decoration: underline;
+    transform: translateX(4px);
+}
+
+/* Explore publications link */
+.lab-end-link a,
+.lab-end-link a:visited {
+    color: var(--lab-accent);
+    text-decoration: none;
+    display: inline-block;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.lab-end-link a:hover {
+    color: var(--lab-ink);
+    text-decoration: underline;
+    transform: translateX(4px);
+}
+
+/* Collaborator links */
+.lab-collaborators a,
+.lab-collaborators a:visited {
+    color: var(--lab-accent);
+}
+
+.lab-collaborators a:hover {
+    color: var(--lab-ink);
+    text-decoration: underline;
+}
